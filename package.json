@@ -1,0 +1,42 @@
+{
+  "name": "@techardentlabs/vive-sdk",
+  "version": "1.0.1",
+  "description": "Official Node/TypeScript client for the Vive WhatsApp messaging API",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build && npm run smoke",
+    "smoke": "node smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "whatsapp",
+    "messaging",
+    "vive"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "@types/node": "^22.16.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techardentlabs/vive-node.git"
+  },
+  "homepage": "https://app.getvive.ai",
+  "bugs": {
+    "url": "https://github.com/techardentlabs/vive-node/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
