@@ -1,0 +1,41 @@
+name: Publish to npm
+
+# Trusted publishing: npm verifies a short-lived OIDC token from this exact workflow in
+# this exact repository, so there is no automation token to store, and the account's 2FA
+# requirement is satisfied without anyone typing a one-time code.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: npm
+    permissions:
+      contents: read
+      # The OIDC token npm checks. Without this the publish is rejected.
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+
+      # npm >= 11.5.1 is required for OIDC trusted publishing.
+      - name: Use an npm that supports trusted publishing
+        run: npm install -g npm@latest
+
+      - name: Build
+        run: npm run build
+
+      # Runs the built package as an installed ES module. 1.0.0 built, packed, typechecked
+      # and published cleanly, then threw ERR_AMBIGUOUS_MODULE_SYNTAX the first time anyone
+      # verified a webhook — only importing the artifact catches that class of bug.
+      - name: Verify the build imports and works
+        run: npm run smoke
+
+      - name: Publish
+        run: npm publish --access public
