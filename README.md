@@ -24,4 +24,4 @@ const message = await vive.sendText({
 - Automatic retry of `429` and `5xx` with backoff and jitter; never retries `4xx`
 - Constant-time webhook signature verification
 
-Full documentation: [docs](../../docs).
+Full documentation: <https://app.getvive.ai/docs/>.
