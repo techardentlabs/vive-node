@@ -1,5 +1,5 @@
 /**
- * Official Node/TypeScript client for the Vive messaging API.
+ * Official Node/TypeScript client for the RoutMe messaging API.
  */
 
 import { createHmac, timingSafeEqual } from "node:crypto";
@@ -7,7 +7,7 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 export interface ViveOptions {
   /** API key from the dashboard. Defaults to process.env.VIVE_API_KEY. */
   apiKey?: string;
-  /** API origin. Defaults to process.env.VIVE_BASE_URL or https://app.getvive.ai. */
+  /** API origin. Defaults to process.env.VIVE_BASE_URL or https://api.routme.io. */
   baseUrl?: string;
   /** Per-request timeout in milliseconds. Defaults to 30_000. */
   timeoutMs?: number;
@@ -153,7 +153,7 @@ interface Envelope<T> {
   data: T;
 }
 
-const DEFAULT_BASE_URL = "https://app.getvive.ai";
+const DEFAULT_BASE_URL = "https://api.routme.io";
 
 export class Vive {
   private readonly apiKey: string;
