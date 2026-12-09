@@ -241,7 +241,7 @@ export class Vive {
           headers: {
             Authorization: `Bearer ${this.apiKey}`,
             "Content-Type": "application/json",
-            "User-Agent": "vive-node/1.0",
+            "User-Agent": "vive-node/1.1",
             ...(idempotencyKey ? { "Idempotency-Key": idempotencyKey } : {}),
           },
           body: JSON.stringify(body),

@@ -1,6 +1,6 @@
 {
   "name": "@techardentlabs/vive-sdk",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Official Node/TypeScript client for the RoutMe WhatsApp messaging API",
   "type": "module",
   "main": "dist/index.js",
@@ -8,6 +8,7 @@
   "files": [
     "dist",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "scripts": {
@@ -25,6 +26,7 @@
     "routme"
   ],
   "license": "MIT",
+  "author": "RoutMe <dev@routme.io> (https://routme.io)",
   "devDependencies": {
     "typescript": "^5.8.3",
     "@types/node": "^22.16.5"
