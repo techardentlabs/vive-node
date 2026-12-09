@@ -1,6 +1,8 @@
 # @techardentlabs/vive-sdk
 
-Official Node/TypeScript client for the [Vive](https://app.getvive.ai) WhatsApp messaging API.
+Official Node/TypeScript client for the [RoutMe](https://routme.io) WhatsApp messaging API.
+
+RoutMe was formerly called Vive. Package, module and class names keep the `vive` prefix for now.
 
 ```bash
 npm install @techardentlabs/vive-sdk
@@ -24,4 +26,4 @@ const message = await vive.sendText({
 - Automatic retry of `429` and `5xx` with backoff and jitter; never retries `4xx`
 - Constant-time webhook signature verification
 
-Full documentation: <https://docs.getvive.ai>.
+Full documentation: <https://docs.routme.io>. Product: <https://routme.io>.

@@ -1,7 +1,7 @@
 {
   "name": "@techardentlabs/vive-sdk",
   "version": "1.0.1",
-  "description": "Official Node/TypeScript client for the Vive WhatsApp messaging API",
+  "description": "Official Node/TypeScript client for the RoutMe WhatsApp messaging API",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -21,7 +21,8 @@
   "keywords": [
     "whatsapp",
     "messaging",
-    "vive"
+    "vive",
+    "routme"
   ],
   "license": "MIT",
   "devDependencies": {
@@ -32,7 +33,7 @@
     "type": "git",
     "url": "git+https://github.com/techardentlabs/vive-node.git"
   },
-  "homepage": "https://app.getvive.ai",
+  "homepage": "https://routme.io",
   "bugs": {
     "url": "https://github.com/techardentlabs/vive-node/issues"
   },
